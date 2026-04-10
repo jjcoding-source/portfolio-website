@@ -7,7 +7,6 @@ export default function About() {
       className="py-24 px-6 lg:px-16 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950"
     >
       <div className="max-w-6xl mx-auto">
-        {/* HEADING */}
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -17,9 +16,7 @@ export default function About() {
           About Me
         </motion.h2>
 
-        {/* MAIN GRID */}
         <div className="grid lg:grid-cols-2 gap-16 items-start">
-          {/* LEFT CONTENT */}
           <motion.div
             initial={{ opacity: 0, x: -40 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -70,7 +67,6 @@ export default function About() {
               build end-to-end solutions.
             </p>
 
-            {/* HIGHLIGHTS */}
             <div className="grid grid-cols-2 gap-4 mt-8">
               {[
                 "Problem Solving",
@@ -89,14 +85,13 @@ export default function About() {
             </div>
           </motion.div>
 
-          {/* RIGHT SIDE */}
           <motion.div
             initial={{ opacity: 0, x: 40 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.7 }}
             className="space-y-8"
           >
-            {/* EDUCATION CARD */}
+
             <div className="bg-white/5 backdrop-blur-xl border border-slate-700 rounded-3xl p-8 shadow-xl">
               <h3 className="text-cyan-400 text-xl font-semibold mb-6">
                 🎓 Education
@@ -125,7 +120,6 @@ export default function About() {
               </div>
             </div>
 
-            {/* STATS CARD */}
             <div className="grid grid-cols-2 gap-4">
               {[
                 { label: "Projects", value: "5+" },
@@ -146,7 +140,6 @@ export default function About() {
           </motion.div>
         </div>
 
-        {/* WHY HIRE ME */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}

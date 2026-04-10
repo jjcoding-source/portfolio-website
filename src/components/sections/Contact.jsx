@@ -10,7 +10,6 @@ export default function Contact() {
     >
       <div className="max-w-5xl mx-auto text-center">
 
-        {/* HEADING */}
         <motion.h2
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -21,7 +20,6 @@ export default function Contact() {
           Get In Touch
         </motion.h2>
 
-        {/* SUBTEXT */}
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -33,7 +31,6 @@ export default function Contact() {
           Feel free to reach out — I’d love to connect.
         </motion.p>
 
-        {/* CARD */}
         <motion.div
           initial={{ opacity: 0, scale: 0.92 }}
           whileInView={{ opacity: 1, scale: 1 }}
@@ -41,12 +38,11 @@ export default function Contact() {
           viewport={{ once: true }}
           className="relative group max-w-xl mx-auto"
         >
-          {/* GLOW */}
+
           <div className="absolute inset-0 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-3xl blur-2xl opacity-10 group-hover:opacity-20 transition duration-500"></div>
 
           <div className="relative bg-white/5 backdrop-blur-xl border border-slate-700 rounded-3xl p-10 shadow-xl">
 
-            {/* CONTACT INFO */}
             <div className="space-y-8 text-left">
 
               {[
@@ -105,7 +101,6 @@ export default function Contact() {
               })}
             </div>
 
-            {/* SOCIAL ICONS */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}

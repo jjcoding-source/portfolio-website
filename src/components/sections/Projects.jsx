@@ -26,7 +26,6 @@ export default function Projects() {
     >
       <div className="max-w-6xl mx-auto">
 
-        {/* HEADER */}
         <div className="flex flex-col md:flex-row justify-between items-center mb-16">
           
           <motion.h2
@@ -38,7 +37,6 @@ export default function Projects() {
             Featured Projects
           </motion.h2>
 
-          {/* FILTER BUTTONS */}
           <div className="flex gap-3 mt-6 md:mt-0 flex-wrap">
             {categories.map((cat) => (
               <button
@@ -51,7 +49,7 @@ export default function Projects() {
                     : 'text-slate-300 hover:text-white'
                 }`}
               >
-                {/* ACTIVE BACKGROUND */}
+
                 {filter === cat && (
                   <motion.span
                     layoutId="active-pill"
@@ -60,7 +58,6 @@ export default function Projects() {
                   />
                 )}
 
-                {/* INACTIVE STYLE */}
                 {filter !== cat && (
                   <span className="absolute inset-0 bg-slate-800 rounded-2xl -z-10 group-hover:bg-slate-700 transition"></span>
                 )}
@@ -71,7 +68,6 @@ export default function Projects() {
           </div>
         </div>
 
-        {/* PROJECT GRID */}
         <motion.div
           layout
           className="grid md:grid-cols-2 gap-10"
@@ -90,13 +86,10 @@ export default function Projects() {
                 }}
                 className="group"
               >
-                {/* CARD WRAPPER FOR HOVER EFFECT */}
                 <div className="relative">
                   
-                  {/* GLOW */}
                   <div className="absolute inset-0 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-3xl blur-xl opacity-0 group-hover:opacity-20 transition duration-500"></div>
 
-                  {/* CARD */}
                   <div className="relative transform transition duration-300 group-hover:-translate-y-2 group-hover:scale-[1.02]">
                     <ProjectCard
                       project={project}
@@ -112,7 +105,6 @@ export default function Projects() {
 
       </div>
 
-      {/* MODAL */}
       <ProjectModal
         project={selectedProject}
         onClose={() => setSelectedProject(null)}

@@ -15,7 +15,6 @@ export default function Hero({ onNavigate }) {
     <section className="min-h-screen flex items-center px-6 lg:px-16 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950">
       <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
 
-        {/* LEFT CONTENT */}
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
@@ -37,10 +36,8 @@ export default function Hero({ onNavigate }) {
             Passionate about building scalable web applications using C#, ASP.NET Core, and SQL Server. Focused on learning, improving, and contributing to real-world projects.
           </p>
 
-          {/* BUTTONS */}
           <div className="flex flex-wrap gap-4">
 
-            {/* Download Resume */}
             <button
               onClick={handleDownloadResume}
               className="group relative px-8 py-4 rounded-2xl font-semibold text-white 
@@ -54,7 +51,6 @@ export default function Hero({ onNavigate }) {
               </span>
             </button>
 
-            {/* GitHub */}
             <a
               href="https://github.com/jjcoding-source"
               target="_blank"
@@ -68,7 +64,6 @@ export default function Hero({ onNavigate }) {
               View GitHub
             </a>
 
-            {/* Projects */}
             <button
               onClick={() => onNavigate('projects')}
               className="px-8 py-4 rounded-2xl font-medium text-cyan-400 
@@ -82,7 +77,6 @@ export default function Hero({ onNavigate }) {
           </div>
         </motion.div>
 
-        {/* RIGHT IMAGE */}
         <motion.div
           initial={{ opacity: 0, scale: 0.85 }}
           animate={{ opacity: 1, scale: 1 }}
@@ -91,10 +85,8 @@ export default function Hero({ onNavigate }) {
         >
           <div className="relative group">
             
-            {/* Glow Effect */}
             <div className="absolute inset-0 rounded-3xl bg-gradient-to-r from-cyan-500 to-blue-500 blur-2xl opacity-20 group-hover:opacity-40 transition duration-500"></div>
 
-            {/* Image Card */}
             <div className="relative w-80 lg:w-96 aspect-square rounded-3xl overflow-hidden border border-slate-700 backdrop-blur-xl bg-white/5 shadow-2xl group-hover:scale-105 transition duration-500">
               <img
                 src={profileImage}

@@ -11,13 +11,12 @@ export default function ProjectModal({ project, onClose }) {
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
     >
-      {/* BACKDROP */}
+
       <div
         className="absolute inset-0 bg-black/80 backdrop-blur-md"
         onClick={onClose}
       ></div>
 
-      {/* MODAL */}
       <motion.div
         initial={{ scale: 0.9, opacity: 0, y: 40 }}
         animate={{ scale: 1, opacity: 1, y: 0 }}
@@ -26,7 +25,7 @@ export default function ProjectModal({ project, onClose }) {
         className="relative bg-white/5 backdrop-blur-xl border border-slate-700 rounded-3xl 
         max-w-4xl w-full max-h-[90vh] overflow-y-auto shadow-2xl"
       >
-        {/* CLOSE */}
+
         <button
           onClick={onClose}
           className="absolute top-6 right-6 p-3 rounded-full bg-slate-800 border border-slate-700 
@@ -37,12 +36,10 @@ export default function ProjectModal({ project, onClose }) {
 
         <div className="p-8 lg:p-10">
 
-          {/* TITLE */}
           <h2 className="text-3xl lg:text-4xl font-bold text-white mb-4">
             {project.title}
           </h2>
 
-          {/* TECH */}
           <div className="flex flex-wrap gap-3 mb-8">
             {project.tech?.map((tech) => (
               <span
@@ -54,12 +51,10 @@ export default function ProjectModal({ project, onClose }) {
             ))}
           </div>
 
-          {/* DESCRIPTION */}
           <p className="text-slate-300 leading-relaxed mb-8">
             {project.description}
           </p>
 
-          {/* FEATURES (SAFE CHECK) */}
           {project.features && project.features.length > 0 && (
             <div className="mb-10">
               <h3 className="text-lg font-semibold text-white mb-4">
@@ -80,10 +75,8 @@ export default function ProjectModal({ project, onClose }) {
             </div>
           )}
 
-          {/* BUTTONS */}
           <div className="flex flex-col sm:flex-row gap-4">
 
-            {/* GITHUB */}
             <a
               href={project.github}
               target="_blank"
@@ -98,7 +91,6 @@ export default function ProjectModal({ project, onClose }) {
               View Code
             </a>
 
-            {/* LIVE */}
             {project.live && (
               <a
                 href={project.live}

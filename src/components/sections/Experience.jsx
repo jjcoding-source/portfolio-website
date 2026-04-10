@@ -8,15 +8,12 @@ export default function Experience() {
     >
       <div className="max-w-6xl mx-auto">
         
-        {/* HEADING */}
         <h2 className="text-4xl lg:text-5xl font-extrabold text-center mb-20 bg-gradient-to-r from-white to-slate-400 text-transparent bg-clip-text">
           Experience
         </h2>
 
-        {/* TIMELINE */}
         <div className="relative border-l border-slate-700 pl-8 space-y-16">
 
-          {/* EXPERIENCE 1 */}
           <motion.div
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -24,10 +21,9 @@ export default function Experience() {
             viewport={{ once: true }}
             className="relative group"
           >
-            {/* TIMELINE DOT */}
+
             <div className="absolute -left-[10px] top-2 w-5 h-5 bg-cyan-500 rounded-full border-4 border-slate-900 shadow-lg group-hover:scale-125 transition"></div>
 
-            {/* CARD */}
             <div className="bg-white/5 backdrop-blur-xl border border-slate-700 rounded-3xl p-8 shadow-xl hover:shadow-cyan-500/10 transition duration-300 hover:-translate-y-1">
               
               <div className="flex flex-col lg:flex-row lg:justify-between lg:items-center mb-6">
@@ -55,7 +51,6 @@ export default function Experience() {
             </div>
           </motion.div>
 
-          {/* EXPERIENCE 2 */}
           <motion.div
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -63,10 +58,9 @@ export default function Experience() {
             viewport={{ once: true }}
             className="relative group"
           >
-            {/* TIMELINE DOT */}
+
             <div className="absolute -left-[10px] top-2 w-5 h-5 bg-purple-500 rounded-full border-4 border-slate-900 shadow-lg group-hover:scale-125 transition"></div>
 
-            {/* CARD */}
             <div className="bg-white/5 backdrop-blur-xl border border-slate-700 rounded-3xl p-8 shadow-xl hover:shadow-purple-500/10 transition duration-300 hover:-translate-y-1">
               
               <div className="flex flex-col lg:flex-row lg:justify-between lg:items-center mb-6">

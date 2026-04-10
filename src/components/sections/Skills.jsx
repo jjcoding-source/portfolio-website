@@ -24,15 +24,12 @@ export default function Skills() {
     >
       <div className="max-w-6xl mx-auto">
 
-        {/* HEADING */}
         <h2 className="text-4xl lg:text-5xl font-extrabold text-center mb-20 bg-gradient-to-r from-white to-slate-400 text-transparent bg-clip-text">
           Skills & Technologies
         </h2>
 
-        {/* GRID */}
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
 
-          {/* CARD COMPONENT */}
           {[
             { title: "Frontend", data: skills.frontend, color: "cyan" },
             { title: "Backend", data: skills.backend, color: "blue" },
@@ -48,21 +45,18 @@ export default function Skills() {
               viewport={{ once: true }}
               className="relative group"
             >
-              {/* GLOW BACKGROUND */}
+ 
               <div className={`absolute inset-0 rounded-3xl blur-2xl opacity-0 group-hover:opacity-20 transition duration-500
                 bg-gradient-to-r from-${section.color}-500 to-${section.color}-400`}
               ></div>
 
-              {/* CARD */}
               <div className="relative bg-white/5 backdrop-blur-xl border border-slate-700 rounded-3xl p-6 shadow-xl 
                               hover:-translate-y-2 transition duration-300">
 
-                {/* TITLE */}
                 <h3 className={`text-xl font-semibold mb-6 text-${section.color}-400`}>
                   {section.title}
                 </h3>
 
-                {/* SKILLS */}
                 <div className="flex flex-wrap gap-3">
                   {section.data.map((skill) => (
                     <span
@@ -81,7 +75,6 @@ export default function Skills() {
           ))}
         </div>
 
-        {/* CONCEPTS */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
